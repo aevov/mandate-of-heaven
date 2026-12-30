@@ -1,0 +1,248 @@
+{
+ "read_via": "git show <origin ref> after fetch",
+ "repos": [
+  {
+   "repo": "aevov/auf-papers",
+   "clone": "auf-papers",
+   "exists": true,
+   "ref": "origin/master",
+   "tip": "5b8925ce43eba571497f048af30470a531c18689",
+   "files": {
+    "papers-2026-10-12/mandate-of-heaven-governance-and-scale-ladder-paper.pdf": {
+     "writer": "38f6b02dfe14b0ae4ee9bd9cd8f920cd9e1583cb",
+     "written_at": "2026-12-09T10:53:19-08:00",
+     "bytes": 9391,
+     "sha256": "0f16fd1b9757b30bf1a7e52402898e1ca8903a5ae22d713ba35ba4eefcc5e82e"
+    },
+    "papers-2026-10-12/PAPER-MANIFEST.md": {
+     "writer": "4ff130a0c07a10eb9295c3ad45223f77c12646e6",
+     "written_at": "2026-12-09T12:36:20-08:00",
+     "bytes": 14451,
+     "sha256": "770e3abfb18beaba74db54d9f61f01dd5ae9d25054c96fdbfdfe05823e372aa8"
+    }
+   }
+  },
+  {
+   "repo": "aevov/Afolabi-LBM-170T-Lattice",
+   "clone": "lbm-substrate/Afolabi-LBM-170T-Lattice",
+   "exists": true,
+   "ref": "origin/main",
+   "tip": "b5aecf979c3400a5974f304f0fbfa8180e2444e2",
+   "files": {
+    "README.md": {
+     "writer": "b5aecf979c3400a5974f304f0fbfa8180e2444e2",
+     "written_at": "2026-12-29T12:29:20-08:00",
+     "bytes": 12103,
+     "sha256": "ea40f03369f0f0f82b4e01aedbc2d917104e6468c4c5a43e6462fe8360c707c4"
+    },
+    "src/mandate/tian-ming.ts": {
+     "writer": "56c6d74ceed1773f92195ba7868c9b7be91af000",
+     "written_at": "2026-05-31T08:20:40+00:00",
+     "bytes": 6326,
+     "sha256": "887cb68f7fa98b60342fe61f4fb2f82a64e97d3b8918ee76fa72f1f862839646"
+    },
+    "src/mandate/celestial-hierarchy.ts": {
+     "writer": "56c6d74ceed1773f92195ba7868c9b7be91af000",
+     "written_at": "2026-05-31T08:20:40+00:00",
+     "bytes": 2752,
+     "sha256": "e4e45547dd9e7adde14da19d320af2cd171a62ca0739e4d173980be3888b9acc"
+    },
+    "src/mandate/virtue-engine.ts": {
+     "writer": "56c6d74ceed1773f92195ba7868c9b7be91af000",
+     "written_at": "2026-05-31T08:20:40+00:00",
+     "bytes": 3117,
+     "sha256": "be4d96eb7516c8e96ff65b3d1d1388b2bbf4f2c062c5e941a34725d227d09cb5"
+    },
+    "src/mandate/index.ts": {
+     "writer": "56c6d74ceed1773f92195ba7868c9b7be91af000",
+     "written_at": "2026-05-31T08:20:40+00:00",
+     "bytes": 487,
+     "sha256": "ca3127044c11d774dca77bb96cefa6cb0b8218245d80b2765083ec6d5f8f343d"
+    },
+    "src/wu-xing/five-phases.ts": {
+     "writer": "56c6d74ceed1773f92195ba7868c9b7be91af000",
+     "written_at": "2026-05-31T08:20:40+00:00",
+     "bytes": 5932,
+     "sha256": "338198059fa737830944e636167343cb7b35eb8ee98d5fcd3136b041793b114d"
+    },
+    "src/lattice/kuramoto.ts": {
+     "writer": "56c6d74ceed1773f92195ba7868c9b7be91af000",
+     "written_at": "2026-05-31T08:20:40+00:00",
+     "bytes": 4046,
+     "sha256": "52c68819675a8db9fbb87ec215da9dbf1ff82f1ef2905810ff4ac1b4a991d948"
+    }
+   }
+  },
+  {
+   "repo": "aevov/Afolabi-LBM-170Q-Lattice",
+   "clone": "lbm-substrate/Afolabi-LBM-170Q-Lattice",
+   "exists": true,
+   "ref": "origin/main",
+   "tip": "78381c1267501ee4ed15e7626f21abfad36609dd",
+   "files": {
+    "src/mandate/tian-ming.ts": {
+     "writer": "f6d38b6f873179b77d5c7358b67629e66a615317",
+     "written_at": "2026-05-31T15:40:48+00:00",
+     "bytes": 6326,
+     "sha256": "887cb68f7fa98b60342fe61f4fb2f82a64e97d3b8918ee76fa72f1f862839646"
+    }
+   }
+  },
+  {
+   "repo": "aevov/Afolabi-LBM-170Qi-Lattice",
+   "clone": "lbm-substrate/Afolabi-LBM-170Qi-Lattice",
+   "exists": true,
+   "ref": "origin/main",
+   "tip": "0117c3a1c5a9b04eadb8afbd47de233c23847350",
+   "files": {
+    "src/mandate/tian-ming.ts": {
+     "writer": "da59ff858de7a1664ed64d9717814e7335ac5857",
+     "written_at": "2026-05-31T15:40:49+00:00",
+     "bytes": 6326,
+     "sha256": "887cb68f7fa98b60342fe61f4fb2f82a64e97d3b8918ee76fa72f1f862839646"
+    }
+   }
+  },
+  {
+   "repo": "aevov/Afolabi-LBM-170S-Lattice",
+   "clone": "lbm-substrate/Afolabi-LBM-170S-Lattice",
+   "exists": true,
+   "ref": "origin/main",
+   "tip": "9b8ae3641d2432c0354e52876e84868a05b1594b",
+   "files": {
+    "src/mandate/tian-ming.ts": {
+     "writer": "23880412b556ecaefd98bdcc5fe90fab82962ce2",
+     "written_at": "2026-05-31T15:40:50+00:00",
+     "bytes": 6326,
+     "sha256": "887cb68f7fa98b60342fe61f4fb2f82a64e97d3b8918ee76fa72f1f862839646"
+    },
+    "src/protocols/registry.ts": {
+     "writer": "23880412b556ecaefd98bdcc5fe90fab82962ce2",
+     "written_at": "2026-05-31T15:40:50+00:00",
+     "bytes": 3865,
+     "sha256": "1e1113b4ebd3396151a39e0504fbf6ee2d357aa78c1072aada0ceee372e216ff"
+    }
+   }
+  },
+  {
+   "repo": "aevov/Afolabi-LBM-170B-Lattice",
+   "clone": "lbm-substrate/Afolabi-LBM-170B-Lattice",
+   "exists": true,
+   "ref": "origin/main",
+   "tip": "cb1d1667ae7fc73f4e38c746c04998864d704db5",
+   "files": {
+    "neuro-cognitive-stack/neuro-cognition.md": {
+     "writer": "880a36a071973b219488fc82088711a1093392a6",
+     "written_at": "2026-05-19T02:17:13-07:00",
+     "bytes": 6542,
+     "sha256": "c9b61df39099bdf4ff9f63cb187e87fd6375bf687ad273211875c48782619f00"
+    }
+   }
+  },
+  {
+   "repo": "aevov/thermics",
+   "clone": "thermics-repo",
+   "exists": true,
+   "ref": "origin/main",
+   "tip": "faac2e9f2c57a02be1c7f7c7f30fc9b8deed92d9",
+   "files": {
+    "README.md": {
+     "writer": "b46b95cf7c3ea5b0b98bfa3619ef1752e7455e2a",
+     "written_at": "2026-12-14T22:37:04-08:00",
+     "bytes": 12822,
+     "sha256": "c1f6214863f88367a68ce937e8a9d56ce84f0a7c657e484d52adfbbffba7d988"
+    },
+    "CONDITIONS.md": {
+     "writer": "4b1de42b0f25e265120229e603f317a8c26749d5",
+     "written_at": "2026-12-13T19:00:40-08:00",
+     "bytes": 33232,
+     "sha256": "ba9b2f199aa7ac6a99da774489ab844aaae98ff256b4306ccb2d171e851ccff7"
+    },
+    "PATHWAY.md": {
+     "writer": "4b1de42b0f25e265120229e603f317a8c26749d5",
+     "written_at": "2026-12-13T19:00:40-08:00",
+     "bytes": 9448,
+     "sha256": "9ea9135ac757b7832d54f0e23ed46cc510801f3deb4a15e459c11fa4114f29c9"
+    },
+    "LICENSE": {
+     "writer": "4b1de42b0f25e265120229e603f317a8c26749d5",
+     "written_at": "2026-12-13T19:00:40-08:00",
+     "bytes": 4319,
+     "sha256": "f3d727bced949e7c6a2b8c6246f5e1125e1120e8e1f3b9593323919507e165ba"
+    }
+   }
+  },
+  {
+   "repo": "aevov/ten-commandments-of-intelligence",
+   "clone": "commandments-repo",
+   "exists": true,
+   "ref": "origin/main",
+   "tip": "c6f77ebd67f9c11c2361935380f9d66dc54cec2f",
+   "files": {
+    "docs/laws-of-sentience-and-sapience.txt": {
+     "writer": "27f4dc23856695485b2f238e442a47e2e0d3cb15",
+     "written_at": "2026-12-28T20:52:23-08:00",
+     "bytes": 9307,
+     "sha256": "e5a07797549576664ccdd282fa72fdd2d576952baf557370a6ec6f25d0371e48"
+    }
+   }
+  },
+  {
+   "repo": "aevov/Afolabi-LMM-Base",
+   "clone": "lmm-repo",
+   "exists": true,
+   "ref": "origin/main",
+   "tip": "e5f86c1d1a8c927840d8b58b356013e2ca51eaf1",
+   "files": {
+    "README.md": {
+     "writer": "e5f86c1d1a8c927840d8b58b356013e2ca51eaf1",
+     "written_at": "2026-12-21T08:12:59-08:00",
+     "bytes": 40584,
+     "sha256": "65dd8bc93face440774862c0ef8cfd7e396bfe48c0a9ab65f5de7f0f945d45e6"
+    },
+    "LICENSE": {
+     "writer": "e5f86c1d1a8c927840d8b58b356013e2ca51eaf1",
+     "written_at": "2026-12-21T08:12:59-08:00",
+     "bytes": 8036,
+     "sha256": "fb52c891854a973784db96a9583902ae5acd3643190fac96377e6d193975ec95"
+    }
+   }
+  },
+  {
+   "repo": "aevov/physics-of-intelligence",
+   "clone": "physics-of-intelligence",
+   "exists": true,
+   "ref": "origin/main",
+   "tip": "5bd1efcb801d691a7f22a3f01e03b6b592aeb2dd",
+   "files": {
+    "delineations/04-quantum-resonance-sentience-continuum.md": {
+     "writer": "96b2fc8baa8e66024cca525c2d1cb760fa391e68",
+     "written_at": "2026-12-11T12:44:57-08:00",
+     "bytes": 7590,
+     "sha256": "85b4f3b0652c518c33425f43effcdfc91cf44e1c0b7c2905efe0f61c5662a30c"
+    },
+    "delineations/05-october-2024-public-intent-record.md": {
+     "writer": "146bef269b1da8c0d465fbc287a76de70478c7f0",
+     "written_at": "2026-12-10T13:40:37-08:00",
+     "bytes": 9969,
+     "sha256": "85abe4c727a256f1454fdd9b1d28dc60790688ce9b2a3b8af91982faad8fc2fd"
+    }
+   }
+  },
+  {
+   "repo": "aevov/sapienta-haven",
+   "clone": "sapienta-repo",
+   "exists": true,
+   "ref": "origin/main",
+   "tip": "c7f0bc467b651f71fbba54bb132be75d7da84e7d",
+   "files": {
+    "check_sapienta.py": {
+     "writer": "c7f0bc467b651f71fbba54bb132be75d7da84e7d",
+     "written_at": "2026-12-29T06:52:09-08:00",
+     "bytes": 44625,
+     "sha256": "f55998d79dec7e6a1f8a35067a00188f7f6c5a560ad9c7976df1e7340a740a2c"
+    }
+   }
+  }
+ ]
+}

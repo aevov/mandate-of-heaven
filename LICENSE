@@ -1,0 +1,91 @@
+Licence terms for this repository
+
+Copyright (c) 2026 Babatope Afolabi · WPWakanda LLC d/b/a Aevov Corporation.
+ORCID 0009-0002-9146-2587. Designation 2026-12-30, version 1.0.
+
+This repository distinguishes three classes of material: the documents, the checker that grades them, and the
+mechanisms they describe. The first two carry a licence, the third does not. It then states one thing about the
+licensed class that the estate's other designation records state in the same form, because this lane designates a
+governance layer whose code and whose doctrine live in repositories other than this one: the designation is
+licensable and no instrument read is claimed by it. Read each section before reusing anything.
+
+1. DOCUMENTS — CC BY 4.0
+
+The prose and tables in README.md, MANDATE.md, CONDITIONS.md, LINEAGE.md, CONNECTIONS.md, PRECEDENCE.md,
+STATUS.md and REFERENCES.md are licensed under the Creative Commons Attribution 4.0 International licence. The
+canonical text is at https://creativecommons.org/licenses/by/4.0/legalcode and the human-readable summary at
+https://creativecommons.org/licenses/by/4.0/deed.en
+
+The designated document is carried under its own terms at its own host: the monograph
+`mandate-of-heaven-governance-and-scale-ladder-paper.pdf` in `aevov/auf-papers` at
+`papers-2026-10-12/`, whose footers read "Confidential & Proprietary — Aevov Technologies". This repository
+quotes that document and routes to it; it does not redistribute it and its licence section does not alter its
+terms. Every quotation here is bounded by the copyright exception for quotation and by the source being the
+author's own work.
+
+You may copy, redistribute, adapt and build commercially on these documents on one condition: attribution.
+Credit as
+
+    Babatope Afolabi, "The Mandate of Heaven (天命): the designation record for the AUF governance layer",
+    Aevov / WPWakanda LLC, 2026. ORCID 0009-0002-9146-2587.
+
+and link to this repository. Where a term quoted here belongs to a third party — the Classical Chinese governance
+vocabulary, the five constants, the five phases, and the Oracle Bone script the lineage passage names — that
+tradition's standing continues to apply to it, as section 5 states.
+
+2. CHECKER — CC BY 4.0
+
+check_mandate.py is this record's verification path: it grades the file inventory, the pins, every quoted span,
+every line locator, every number in the prose, the CJK forms against the blobs that carry them, the status labels
+against the registers that publish them, the recorded absences, the dates, the route table, the privacy boundary
+and the prose register. It carries the same licence as the documents, so a reader can rerun it against a clone
+and compare output. It is published to make the citations checkable, not as reference code for any implementation
+of a governance layer. `pins.py` is licensed the same way.
+
+3. MECHANISMS — NOT LICENSED BY THIS REPOSITORY
+
+Nothing here grants any right to the executable material the documents describe. That includes the mandate state
+machine and its thresholds (`src/mandate/tian-ming.ts`), the virtue weighting over the seven input fields
+(`src/mandate/virtue-engine.ts`), the rank capability table (`src/mandate/celestial-hierarchy.ts`), the generative
+and overcoming cycle engine and its phase maps (`src/wu-xing/five-phases.ts`), the protocol registry and its
+`mandateRequired` precondition (`src/protocols/registry.ts`), the Kuramoto order-parameter tracking in
+`src/lattice/kuramoto.ts`, and the `Z_M` field impedance layer the 170B record describes. Those are named here at
+the level their own repositories describe them and are not licensed by this repository. The estate's published
+position on the split is stated at `aevov/thermics` `README.md:92`: "The concept and the priority are public; the
+mechanism is licensed." 
+
+Within that split, the licensed subject of this lane is the designation: the governance layer as a record with a
+dated precedence chain, the reading of which published file carries which part of it, and the condition table
+that says what is declared, what is implemented, and what nothing grades.
+
+One sentence bounds it. The designation is licensable; no instrument read is claimed by it. Every status cell in
+`CONDITIONS.md` copies a label from the register named beside it or states the read that produces it, and
+`check_mandate.py` fails if any row in this tree carries the label `graded` for a mandate behaviour that no
+instrument reads. Nothing here asserts a right over the words "mandate", "heaven", "virtue" or "five phases" used
+in general, commercial or political speech, and nothing here states that any deployed system holds, has held, or
+can hold a mandate.
+
+4. PRIOR ART
+
+The designation of one repository as the record for this layer, the statement that the doctrine's primary document
+cannot render its own CJK while the lattice module files can, and the three-threshold table in `CONDITIONS.md` §5
+are published here as prior art, dated 2026-12-30. Publication is not a grant of licence and not a waiver of any
+claim.
+
+The doctrine itself is earlier than this record. `MANDATE.md` §1 cites the monograph dated 2026-10-12 in
+`aevov/auf-papers`, whose PDF was written into that repository at commit `38f6b02` on 2026-12-09, and the code is
+earlier still: `src/mandate/tian-ming.ts` at commit `56c6d74` on 2026-05-31 08:20:40Z. The estate's anchor register is `aevov/thermics` `CONDITIONS.md` §10, "Anchors, and the
+date each was read", whose own reads were taken 14 December 2026. This repository adds no row to that register, because
+it grades designation rows against cells this repository does not carry.
+
+5. MATERIAL ABOUT TRADITIONS
+
+This repository uses terms drawn from living traditions: the mandate-of-heaven formulation of governance, the five
+constant virtues, the celestial rank names, and the five-phase cycle. Those traditions are not this author's
+invention and no claim is made to own them. Where a tradition's concept is used as a technical term, the term is
+the author's formalisation and the concept belongs to the tradition, which is named as such. This section is the
+clause published at `aevov/thermics` `LICENSE` §5 restated for this lane, with the additional terms the
+`aevov/Afolabi-LMM-Base` `LICENSE` §5 names alongside it.
+
+The characters 天命, 五常, 仁, 義, 禮, 智, 信, 天子, 諸侯, 大夫, 士, 庶民, 五行, 生 and 克 appear in this repository because the
+lattice repositories that define the identifiers use them; they are cited, not claimed.
