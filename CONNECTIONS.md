@@ -59,24 +59,33 @@ agreeing, because the record's claim is that one module was written once and car
 
 ## 4. Served carriage
 
-The hit column counts case-insensitive matches of `mandate`, `heaven` and 天命 summed over the two surfaces read for
-that name: the static index and the `resolve/main` card. A 0 therefore means the concept is named on neither.
+The hit column counts case-insensitive matches of the string `mandate of heaven` (whitespace-tolerant) and 天命,
+summed over the two surfaces read for that name: the static index and the `resolve/main` card. A 0 therefore means the
+concept is named on neither. The instrument is the read command, which also prints a second
+column counting `mandate`, `heaven` and 天命 separately; the table below is the phrase count, and both columns are in
+the read file whose sha256 prefix is `cfed68ba91cd811c`, 2026-12-30T15:09:06Z, held with this lane's working notes
+rather than published here.
 
 | Surface | Count | Hit detail | Read |
 |---|---|---|---|
-| Spaces in the author listing | 27 | 27 of 27 static indexes and 27 of 27 cards returned 200 | 2026-12-30T14:09:48Z, the §5 read |
-| Spaces whose index or card names the concept | 5 of 27 | `mandate-of-heaven` 65, `aevov-site` 3, `auf-library` 2, `large-manipura-model` 2, `brax3-showcase` 1 | same read |
-| Spaces carrying a CJK code point | 1 of 27 | `mandate-of-heaven` prints 15 occurrences across its index and its card; the other four rows above are Latin-only | same read |
+| Spaces in the author listing | 28 | 28 of 28 static indexes and 28 of 28 cards returned 200 | 2026-12-30T15:09:06Z, the §5 method |
+| Spaces whose index or card names the concept | 5 of 28 | `mandate-of-heaven` 46, `aevov-site` 2, `large-manipura-model` 2, `auf-library` 1, `brax3-showcase` 1 | same read |
+| Spaces carrying a CJK code point | 1 of 28 | `mandate-of-heaven` prints 119 code points across its index and its card; the other four rows above are Latin-only | same read |
 | Datasets in the author listing | 11 | 11 of 11 cards returned 200 | same read |
-| Datasets whose card names the concept | 2 of 11 | `aevov-papers` 2, `aevov` 1 | same read |
-| auf-library doc page for the monograph | 200, 37,001 B | 25 phrase hits, 0 CJK code points, 67 U+25A0 in 50 runs | same read |
+| Datasets whose card names the concept | 2 of 11 | `aevov` 1, `aevov-papers` 1 | same read |
+| auf-library doc page for the monograph | 200, 37,001 B, SHA-256 first 12 `adcc11cf3c99` | 23 phrase hits, 83 separate-word hits, 0 CJK code points, 73 U+25A0 in 53 runs | same read |
 
-The same instrument read 26 listed Spaces, the concept named on 4 of them, and 0 CJK code points on any served
-surface at 2026-12-30T13:39:38Z, before this lane published. The rows above are the read taken after it: the listing
-moved 26 to 27, the carriage moved 4 to 5, and `mandate-of-heaven` is the first surface in that read to print a CJK
-code point. Its own card states the counts on a dated read rather than restating them from this table. The estate
-surfaces that carry a Spaces total are listed in `STATUS.md` §3 with the figure each prints today; those figures go
-stale the moment this lane publishes, and this record states that rather than updating files in other lanes.
+Two earlier reads of the same surfaces are on record. At 2026-12-30T13:39:38Z, before this lane published, the
+listing returned 26 Spaces with the concept named on 4 of them and no CJK code point on any served surface. At
+2026-12-30T14:09:48Z, after the first publish, it returned 27 with the concept named on 5. The set of named surfaces
+is the same in both of those reads and in the one above, and the per-surface counts are not: the two earlier reads
+were taken by an inline command that this lane did not keep, and their figures do not reproduce. Re-reading the
+unchanged doc page digest `adcc11cf3c99` with this instrument gives 73 U+25A0 in 53 runs where the 14:09:48Z row
+printed 67 in 50, so that figure was a property of the unrecorded command rather than of the page. The rows above
+carry the kept instrument. Its own card states the counts on a dated read rather than restating them from this table.
+The estate surfaces that carry a Spaces total are listed in `STATUS.md` §3 with the figure each prints today; those
+figures go stale the moment this lane publishes, and this record states that rather than updating files in other
+lanes.
 
 ## 5. How the served read is taken
 

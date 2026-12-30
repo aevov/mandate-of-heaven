@@ -11,7 +11,7 @@ date is derived from `pins.json`, which `pins.py` writes from `git show` at `ori
 | Designation | 2026-12-30, version 1.0 | a later designation row in `README.md` §1 |
 | Author of record | Babatope Afolabi, ORCID 0009-0002-9146-2587 | the `user.name` value in the author's global git configuration, set to this form 2026-12-29 |
 | Repository | `github.com/aevov/mandate-of-heaven` | first push |
-| Space | `huggingface.co/wpwakanda/mandate-of-heaven`, static, tree commit `7b778ff`, served index 200 at 22,457 B | a later publish from `scratch/hf-mandate/push_space.py` |
+| Space | `huggingface.co/wpwakanda/mandate-of-heaven`, static, public: 14 site files over 272,978 B and a 9,650 B card, served index 200 at 22,376 B once the host's 101-character script is removed, read 2026-12-30T15:09:06Z | a later publish from `scratch/hf-mandate/push_space.py`, which prints each publish's tree and card commit; this row states a served read rather than a commit so that publishing this record does not make it stale |
 | Pinned surface | 11 repositories, 24 paths | adding a cited file to `pins.py` `TARGETS` |
 
 ## 2. Pinned figures
@@ -45,13 +45,13 @@ form. Every row moves only if that file is rewritten in its repository and `pins
 |---|---|---|---|
 | Monograph raw route | 200, 9,391 B, digest matches `0f16fd1b9757` | 2026-12-30 | any rewrite of the PDF in `auf-papers` |
 | auf-library doc page for the monograph | 200, 37,001 B, SHA-256 first 12 `adcc11cf3c99` | 2026-12-30 | every rebuild of the `wpwakanda/auf-library` Space changes this value; the record asserts the CJK absence, not the length |
-| Same page, placeholder runs | 67 U+25A0 in 50 runs, 0 CJK code points | 2026-12-30 | same |
+| Same page, placeholder runs | 73 U+25A0 in 53 runs, 0 CJK code points | 2026-12-30T15:09:06Z | same; this row corrects the 67-in-50 figures printed at 14:09:48Z, which do not reproduce against the unchanged digest `adcc11cf3c99` |
 | Monograph content streams | 3 page streams, 45 fallback operands, 59 positions, 0 CJK, 0 `/FontFile`, "Confidential" 3 | 2026-12-30 | the pinned blob; gradeable offline from `pins.json` |
-| Hub Spaces on the author account | 27 rows after this Space published at 14:08:05Z; 26 before it; 27 counted on 2026-12-29 | 2026-12-30T14:09:48Z | a new Space, or one leaving the listing: `coolbro-testing` left it between the 2026-12-29 and 2026-12-30 reads while still serving 200 at its API path and its static index, so the listing is not a census |
+| Hub Spaces on the author account | 28 rows; the row count moved 27 (2026-12-29T21:49:24Z) to 26 (2026-12-30T13:39:38Z) to 27 (14:09:48Z, this Space entering) to 28 (15:09:06Z, `coolbro-testing` returning) | 2026-12-30T15:09:06Z | a new Space, or one leaving the listing: `coolbro-testing` left it between the 2026-12-29 and 2026-12-30 reads while still serving 200 at its API path and its static index, so the listing is not a census |
 | Hub datasets on the author account | 11 | 2026-12-29 | a new dataset |
 | Collection `afolabi-unified-framework-…` | 38 items, the last added 2026-12-30 with this Space's note | 2026-12-30T14:12Z | a card added or removed |
 | Local carriage | 14 unique repositories return a match, 3 return none; the flagship's 3 matches are not the governance layer; full table in `CONNECTIONS.md` §2 | 2026-12-30 | any cited repository gaining or losing a mention |
-| Served carriage | 5 of 27 listed Spaces and 2 of 11 datasets name the concept; 1 Space carries a CJK code point, this one; every index and card read 200 | 2026-12-30T14:09:48Z | a Space gaining or losing the phrase, or the listing changing size; table in `CONNECTIONS.md` §4, which also holds the 2026-12-30T13:39:38Z pre-publish read of 4 of 26 with 0 CJK |
+| Served carriage | 5 of 28 listed Spaces and 2 of 11 datasets name the concept; 1 Space carries a CJK code point, this one; all 28 indexes and all 28 cards read 200 | 2026-12-30T15:09:06Z | a Space gaining or losing the phrase, or the listing changing size; table in `CONNECTIONS.md` §4, which states the counting rule used and the 2026-12-30T14:09:48Z and 13:39:38Z reads it supersedes |
 
 ## 4. Surfaces that state a Spaces total, and the figure each prints today
 
