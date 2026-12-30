@@ -64,21 +64,23 @@ that name: the static index and the `resolve/main` card. A 0 therefore means the
 
 | Surface | Count | Hit detail | Read |
 |---|---|---|---|
-| Spaces in the author listing | 26 | 26 of 26 static indexes and 26 of 26 cards returned 200 | 2026-12-30T13:39:38Z, the §5 read |
-| Spaces whose index or card names the concept | 4 of 26 | `aevov-site` 3, `auf-library` 2, `large-manipura-model` 2, `brax3-showcase` 1 | same read |
-| Spaces carrying a CJK code point | 0 of 26 | the phrase carriage above is Latin-only on every served surface | same read |
+| Spaces in the author listing | 27 | 27 of 27 static indexes and 27 of 27 cards returned 200 | 2026-12-30T14:09:48Z, the §5 read |
+| Spaces whose index or card names the concept | 5 of 27 | `mandate-of-heaven` 65, `aevov-site` 3, `auf-library` 2, `large-manipura-model` 2, `brax3-showcase` 1 | same read |
+| Spaces carrying a CJK code point | 1 of 27 | `mandate-of-heaven` prints 15 occurrences across its index and its card; the other four rows above are Latin-only | same read |
 | Datasets in the author listing | 11 | 11 of 11 cards returned 200 | same read |
 | Datasets whose card names the concept | 2 of 11 | `aevov-papers` 2, `aevov` 1 | same read |
 | auf-library doc page for the monograph | 200, 37,001 B | 25 phrase hits, 0 CJK code points, 67 U+25A0 in 50 runs | same read |
 
-Adding this Space moves the Spaces rows from 26 to 27 and the carriage rows from 4 to 5, and adds a card that states
-the counts on a dated read. The estate
+The same instrument read 26 listed Spaces, the concept named on 4 of them, and 0 CJK code points on any served
+surface at 2026-12-30T13:39:38Z, before this lane published. The rows above are the read taken after it: the listing
+moved 26 to 27, the carriage moved 4 to 5, and `mandate-of-heaven` is the first surface in that read to print a CJK
+code point. Its own card states the counts on a dated read rather than restating them from this table. The estate
 surfaces that carry a Spaces total are listed in `STATUS.md` §3 with the figure each prints today; those figures go
 stale the moment this lane publishes, and this record states that rather than updating files in other lanes.
 
 ## 5. How the served read is taken
 
 One HTTPS request per route, no `Authorization` header (an auth header on a static Space host returns a 401 artifact
-that looks like a missing page), a 1.5 s pause between hosts, and one retry on 401 or 429. `resolve/main` is used for
+that looks like a missing page), a 1.2 s pause between hosts, a 2.0 s pause before each retry, and one retry on 401 or 429. `resolve/main` is used for
 cards, `static.hf.space` for served pages, and the author listing at
 `https://huggingface.co/api/spaces?author=<ns>&limit=1000` for the census, whose rows key on `id`, not `name`.
