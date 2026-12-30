@@ -11,7 +11,7 @@ date is derived from `pins.json`, which `pins.py` writes from `git show` at `ori
 | Designation | 2026-12-30, version 1.0 | a later designation row in `README.md` §1 |
 | Author of record | Babatope Afolabi, ORCID 0009-0002-9146-2587 | the `user.name` value in the author's global git configuration, set to this form 2026-12-29 |
 | Repository | `github.com/aevov/mandate-of-heaven` | first push |
-| Space | `huggingface.co/wpwakanda/mandate-of-heaven`, static, public: 14 site files over 272,978 B and a 9,650 B card, served index 200 at 22,376 B once the host's 101-character script is removed, read 2026-12-30T15:09:06Z | a later publish from `scratch/hf-mandate/push_space.py`, which prints each publish's tree and card commit; this row states a served read rather than a commit so that publishing this record does not make it stale |
+| Space | `huggingface.co/wpwakanda/mandate-of-heaven`, static and public: 11 pages over 14 site files, 16 served routes read back at 0 drift and 0 unread by `check_space.py --served` at 2026-12-30T15:16Z | a later publish from `scratch/hf-mandate/push_space.py`, which prints the tree commit, the card commit and the byte counts it wrote. The row carries no commit and no byte total on purpose: the card prints this record's commit and its rendered line count, so any record edit needs a rebuild, and a row naming a commit would be stale the moment it is published |
 | Pinned surface | 11 repositories, 24 paths | adding a cited file to `pins.py` `TARGETS` |
 
 ## 2. Pinned figures
